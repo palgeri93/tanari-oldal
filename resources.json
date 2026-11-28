@@ -78,6 +78,18 @@
   ],
   "resources": [
     {
+      "id": "mappamuhely",
+      "title": "Mappaműhely",
+      "category": "digitalis-kultura",
+      "description": "Ide mentheted az órai munkáidat. Saját tanulói mappa, feltöltés és letöltés a meglévő műhelyes belépéseddel. A korábbi beadásaid megmaradnak.",
+      "url": "https://palgeri93.alwaysdata.net/topografia/fajlok/",
+      "embed": false,
+      "featured": true,
+      "source": "Saját alkalmazás",
+      "group": "Órai munkák",
+      "kind": "Saját fájltár"
+    },
+    {
       "id": "sakkmuhely",
       "title": "Sakkműhely",
       "category": "tanulas",
@@ -3027,7 +3039,7 @@
       "downloadSize": "64,5 MB"
     }
   ],
-  "updatedAt": "2026-11-25",
+  "updatedAt": "2026-11-28",
   "series": [
     {
       "id": "magyarorszag-tortenete",
