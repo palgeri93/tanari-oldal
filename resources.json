@@ -87,7 +87,9 @@
       "featured": true,
       "source": "Saját alkalmazás",
       "group": "Órai munkák",
-      "kind": "Saját fájltár"
+      "kind": "Saját fájltár",
+      "preview": "assets/mappamuhely-logo.svg",
+      "previewAlt": "Mappaműhely: arany mappa, mentett munkát jelölő lappal és pipával"
     },
     {
       "id": "sakkmuhely",
@@ -3039,7 +3041,7 @@
       "downloadSize": "64,5 MB"
     }
   ],
-  "updatedAt": "2026-11-28",
+  "updatedAt": "2026-11-29",
   "series": [
     {
       "id": "magyarorszag-tortenete",
