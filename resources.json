@@ -78,6 +78,20 @@
   ],
   "resources": [
     {
+      "id": "office-feladatok",
+      "title": "Office feladatok",
+      "category": "digitalis-kultura",
+      "description": "Word-, Excel- és PowerPoint-tananyagok, valamint Excel-képletkártyák. Megnyitás a megszokott tanulói belépéssel, lapozható, nagyítható és teljes képernyős PDF-olvasóban.",
+      "url": "https://palgeri93.alwaysdata.net/topografia/office/",
+      "embed": false,
+      "featured": true,
+      "source": "Saját NAS-tananyagtár",
+      "group": "Office feladatok",
+      "kind": "Belépéshez kötött PDF-tananyagok",
+      "preview": "https://palgeri93.alwaysdata.net/topografia/office/logo.svg",
+      "previewAlt": "Office feladatok: dokumentum sötétzöld alapon"
+    },
+    {
       "id": "tortenelem-diasorok",
       "title": "Történelem diasorok",
       "category": "tortenelem",
@@ -3055,7 +3069,7 @@
       "downloadSize": "64,5 MB"
     }
   ],
-  "updatedAt": "2026-11-29",
+  "updatedAt": "2026-12-05",
   "series": [
     {
       "id": "magyarorszag-tortenete",
