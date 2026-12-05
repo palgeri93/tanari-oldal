@@ -78,6 +78,20 @@
   ],
   "resources": [
     {
+      "id": "tortenelem-diasorok",
+      "title": "Történelem diasorok",
+      "category": "tortenelem",
+      "description": "Az 5–8. évfolyam történelmi diasorai. A saját évfolyamod anyagai a megszokott műhelyes bejelentkezéssel, lapozható és teljes képernyős vetítéssel.",
+      "url": "https://palgeri93.alwaysdata.net/topografia/diasorok/",
+      "embed": false,
+      "featured": true,
+      "source": "Saját alkalmazás",
+      "group": "Órai diasorok",
+      "kind": "Diasorok · 5–8. évfolyam",
+      "preview": "https://palgeri93.alwaysdata.net/topografia/diasorok/logo.svg",
+      "previewAlt": "Történelem diasorok: arany vetítővászon sötétzöld alapon"
+    },
+    {
       "id": "mappamuhely",
       "title": "Mappaműhely",
       "category": "digitalis-kultura",
