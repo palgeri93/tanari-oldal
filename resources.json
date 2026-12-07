@@ -3067,9 +3067,20 @@
       "download": true,
       "downloadType": "APPXBUNDLE",
       "downloadSize": "64,5 MB"
+    },
+    {
+      "id": "worldometer-vilagstatisztikak",
+      "title": "Worldometer – világstatisztikák",
+      "category": "foldrajz",
+      "description": "Világ- és országstatisztikák, népességi adatok, energia-, víz- és környezeti mutatók. Az élő számlálók statisztikai becsléseket mutatnak.",
+      "url": "https://www.worldometers.info/",
+      "embed": false,
+      "kind": "Adatbázis",
+      "group": "Adatbázisok",
+      "source": "Worldometer"
     }
   ],
-  "updatedAt": "2026-12-05",
+  "updatedAt": "2026-12-07",
   "series": [
     {
       "id": "magyarorszag-tortenete",
