@@ -1,0 +1,25 @@
+const q=(id,sentence,parts,note='')=>({id,sentence,note,key:parts.map(([start,end,type,explanation=''])=>({start,end,type,explanation}))});
+export const BUILTIN=[
+ q('b01','A kíváncsi macska reggel tejet iszik.',[[2,2,'j_minoseg','Milyen macska? Kíváncsi.'],[3,3,'alany','Ki iszik? A macska.'],[4,4,'h_ido','Mikor iszik? Reggel.'],[5,5,'targy','Mit iszik? Tejet.'],[6,6,'allitmany','Mit csinál? Iszik.']]),
+ q('b02','Péter a kertben labdázik.',[[1,1,'alany'],[3,3,'h_hely','Hol labdázik? A kertben.'],[4,4,'allitmany']]),
+ q('b03','Anna szép képet rajzol.',[[1,1,'alany'],[2,2,'j_minoseg'],[3,3,'targy'],[4,4,'allitmany']]),
+ q('b04','Három madár ül az ágon.',[[1,1,'j_mennyiseg','Hány madár? Három.'],[2,2,'alany'],[3,3,'allitmany'],[5,5,'h_hely']]),
+ q('b05','A fiú ceruzával ír.',[[2,2,'alany'],[3,3,'h_eszkoz','Mivel ír? Ceruzával.'],[4,4,'allitmany']]),
+ q('b06','Lili a testvérével sétál.',[[1,1,'alany'],[3,3,'h_tars','Kivel együtt sétál? A testvérével.'],[4,4,'allitmany']]),
+ q('b07','A gyerekek vidáman énekelnek.',[[2,2,'alany'],[3,3,'h_mod','Hogyan énekelnek? Vidáman.'],[4,4,'allitmany']]),
+ q('b08','Péter betegen fekszik.',[[1,1,'alany'],[2,2,'h_allapot','Milyen állapotban? Betegen.'],[3,3,'allitmany']]),
+ q('b09','Anya a gyermekének mesét olvas.',[[1,1,'alany'],[3,3,'h_reszes','Kinek olvas? A gyermekének.'],[4,4,'targy'],[5,5,'allitmany']]),
+ q('b10','Péter fáradtságtól ásít.',[[1,1,'alany'],[2,2,'h_ok','Mi miatt ásít? Fáradtságtól.'],[3,3,'allitmany']]),
+ q('b11','A csapat győzelemért küzd.',[[2,2,'alany'],[3,3,'h_cel','Mi célból küzd? A győzelemért.'],[4,4,'allitmany']]),
+ q('b12','A lány kétszer kopogott.',[[2,2,'alany'],[3,3,'h_szam','Hányszor? Kétszer.'],[4,4,'allitmany']]),
+ q('b13','Péter nagyon siet.',[[1,1,'alany'],[2,2,'h_fokmertek','Mennyire siet? Nagyon.'],[3,3,'allitmany']]),
+ q('b14','A gyerekek a ház előtt játszanak.',[[2,2,'alany'],[4,5,'h_hely','Hol? A ház előtt. A névutó együtt alkot mondatrészt a főnévvel.'],[6,6,'allitmany']]),
+ q('b15','Juli könyve eltűnt.',[[1,1,'j_birtokos','Kinek a könyve? Juli könyve.'],[2,2,'alany'],[3,3,'allitmany']]),
+ q('b16','Ez a ház tetszik.',[[1,1,'j_kijelolo','Melyik ház? Ez.'],[3,3,'alany'],[4,4,'allitmany']]),
+ q('b17','Pista, a barátom, megérkezett.',[[1,1,'alany'],[3,3,'j_ertelmezo','A barátom a Pista alany utólagos értelmezője.'],[4,4,'allitmany']]),
+ q('b18','A tanulók a sikerben bíznak.',[[2,2,'alany'],[4,4,'h_allando','Miben bíznak? A sikerben. Az ige kötött vonzata.'],[5,5,'allitmany']]),
+ q('b19','A hernyó pillangóvá változik.',[[2,2,'alany'],[3,3,'h_eredmeny','Mivé változik? Pillangóvá.'],[4,4,'allitmany']]),
+ q('b20','A szobor márványból készült.',[[2,2,'alany'],[3,3,'h_eredet','Miből készült? Márványból.'],[4,4,'allitmany']]),
+ q('b21','A vendég egy órán át várt.',[[2,2,'alany'],[3,5,'h_idotartam','Mennyi ideig? Egy órán át.'],[6,6,'allitmany']]),
+ q('b22','A testvérem tanár volt.',[[2,2,'alany'],[3,4,'allitmany','Összetett, névszói-igei állítmány: tanár volt.']])
+];

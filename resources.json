@@ -74,6 +74,14 @@
       "color": "#28584c",
       "tint": "#edf2ee",
       "description": "Munkafüzetek és megosztott dokumentumok az eredeti gyűjteményből."
+    },
+    {
+      "id": "ai-kepzes",
+      "title": "AI Képzés",
+      "icon": "✧",
+      "color": "#256458",
+      "tint": "#e7f1eb",
+      "description": "Mondatelemző, számolóműhely és molekulaépítő interaktív tanulói alkalmazások."
     }
   ],
   "resources": [
@@ -3078,6 +3086,36 @@
       "kind": "Adatbázis",
       "group": "Adatbázisok",
       "source": "Worldometer"
+    },
+    {
+      "id": "ai-mondatelemzo",
+      "title": "Mondatelemző",
+      "category": "ai-kepzes",
+      "description": "Mondatrészek kijelölése, szabályos aláhúzások, ellenőrzés és tanári Excel-import.",
+      "url": "https://palfigergo.hu/ai-kepzes/mondatelemzo/",
+      "embed": false,
+      "kind": "Gyakorló",
+      "source": "Saját alkalmazás"
+    },
+    {
+      "id": "ai-szamolomuhely",
+      "title": "Számolóműhely",
+      "category": "ai-kepzes",
+      "description": "Szorzótábla 1–11 × 1–20-ig és egész számok összeadása, kivonása, szorzása.",
+      "url": "https://palfigergo.hu/ai-kepzes/matek/",
+      "embed": false,
+      "kind": "Gyakorló",
+      "source": "Saját alkalmazás"
+    },
+    {
+      "id": "ai-molekulaepito",
+      "title": "Molekulaépítő",
+      "category": "ai-kepzes",
+      "description": "Atomok és egyszeres, kettős, hármas kötések összekapcsolása, 12 molekula ellenőrzése.",
+      "url": "https://palfigergo.hu/ai-kepzes/molekula/",
+      "embed": false,
+      "kind": "Gyakorló",
+      "source": "Saját alkalmazás"
     }
   ],
   "updatedAt": "2026-12-07",
