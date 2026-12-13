@@ -33,4 +33,6 @@ test('molecular checking rejects right atom counts with wrong bonds or disconnec
  const water=MOLECULES[0];assert.ok(!graphMatches([{id:1,el:'O'},{id:2,el:'H'},{id:3,el:'H'}],[{a:1,b:2,order:1},{a:2,b:3,order:1}],water));
  const oxygen=MOLECULES.find(m=>m.id==='oxygen');assert.ok(!graphMatches([{id:1,el:'O'},{id:2,el:'O'}],[{a:1,b:2,order:1}],oxygen));
  assert.equal(formula([{el:'O'},{el:'H'},{el:'H'}]),'H2O');
+ assert.equal(formula([{el:'Cl'},{el:'H'}]),'HCl');
+ assert.equal(formula([{el:'H'},{el:'N'},{el:'H'},{el:'H'}]),'NH3');
 });
