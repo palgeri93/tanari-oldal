@@ -81,7 +81,7 @@
       "icon": "✧",
       "color": "#256458",
       "tint": "#e7f1eb",
-      "description": "Mondatelemző, számolóműhely és molekulaépítő interaktív tanulói alkalmazások."
+      "description": "Interaktív tanulói műhelyek, narrált Árpád-kori tananyag, nyomtatható tanulókártyák és letölthető tanári metapromptok."
     }
   ],
   "resources": [
@@ -3116,9 +3116,95 @@
       "embed": false,
       "kind": "Gyakorló",
       "source": "Saját alkalmazás"
+    },
+    {
+      "id": "ai-arpad-kor",
+      "title": "Az Árpádok nyomában",
+      "description": "Interaktív történelem 5. osztályosoknak: 14 fejezet, krónikaképek, magyar narráció, legendák és történelmi térképek.",
+      "url": "https://arpad-kor-idoutazas-5.frostybeach8.chatgpt.site/#01",
+      "kind": "Interaktív tananyag",
+      "preview": "ai-kepzes/anyagok/arpad-kor-elozetes.webp",
+      "category": "ai-kepzes",
+      "embed": false,
+      "source": "Saját hozzáadás"
+    },
+    {
+      "id": "ai-teleki-pdf",
+      "title": "Teleki Pál - nyomtatható tanulókártyák",
+      "description": "50 kétoldalas kártya, 14 A4-es PDF-oldalon. 100% méretben, hosszú él menti fordítással nyomtasd; először az első két oldallal készíts próbát.",
+      "url": "https://palfigergo.hu/ai-kepzes/anyagok/teleki-pal-tanulokartyak-nyomtathato.pdf",
+      "kind": "Tanulókártyák",
+      "download": true,
+      "downloadType": "PDF",
+      "category": "ai-kepzes",
+      "embed": false,
+      "source": "Saját hozzáadás",
+      "downloadSize": "97 KB"
+    },
+    {
+      "id": "ai-teleki-csv",
+      "title": "Teleki Pál - tanulókártyák forrásadatai",
+      "description": "Az eredeti 50 kérdés-válasz pár Front és Back oszlopokkal, UTF-8 CSV-formátumban.",
+      "url": "https://palfigergo.hu/ai-kepzes/anyagok/teleki-pal-tanulokartyak.csv",
+      "kind": "Forrásadat",
+      "download": true,
+      "downloadType": "CSV",
+      "category": "ai-kepzes",
+      "embed": false,
+      "source": "Saját hozzáadás",
+      "downloadSize": "9 KB"
+    },
+    {
+      "id": "ai-kartya-metaprompt",
+      "title": "Tanulókártya-metaprompt és nyomtatási útmutató",
+      "description": "Másolható és letölthető metaprompt CSV-ből készülő kártyákhoz: A4-es tördelés, biztonságos margók, vágásjelek és kétoldalas illesztés.",
+      "url": "https://palfigergo.hu/ai-kepzes/tanulokartyak/",
+      "kind": "Metaprompt",
+      "category": "ai-kepzes",
+      "embed": false,
+      "source": "Saját hozzáadás"
+    },
+    {
+      "id": "ai-kreta-metaprompt",
+      "title": "KRÉTA tanmenet létrehozása",
+      "description": "Letölthető Word-segédanyag a tanmenet KRÉTA-importhoz előkészítéséhez, 180 órás példával.",
+      "url": "https://palfigergo.hu/ai-kepzes/anyagok/kreta-tanmenet-letrehozasa.docx",
+      "kind": "Tanári segédanyag",
+      "download": true,
+      "downloadType": "DOCX",
+      "category": "ai-kepzes",
+      "embed": false,
+      "source": "Saját hozzáadás",
+      "downloadSize": "14 KB"
+    },
+    {
+      "id": "ai-prezentacio-metaprompt",
+      "title": "Prezentáció metaprompting",
+      "description": "Szerkeszthető Word-prompt tanórai diasor készítéséhez: bemenetek, tanulási célok, vizuális szabályok és ellenőrzés.",
+      "url": "https://palfigergo.hu/ai-kepzes/anyagok/prezentacio-metaprompting.docx",
+      "kind": "Metaprompt",
+      "download": true,
+      "downloadType": "DOCX",
+      "category": "ai-kepzes",
+      "embed": false,
+      "source": "Saját hozzáadás",
+      "downloadSize": "16 KB"
+    },
+    {
+      "id": "ai-oraterv-metaprompt",
+      "title": "Óraterv metaprompt",
+      "description": "Letölthető Word-prompt az OH B szerkezetét követő óratervhez, differenciáláshoz és ellenőrzéshez.",
+      "url": "https://palfigergo.hu/ai-kepzes/anyagok/oraterv-metaprompt.docx",
+      "kind": "Metaprompt",
+      "download": true,
+      "downloadType": "DOCX",
+      "category": "ai-kepzes",
+      "embed": false,
+      "source": "Saját hozzáadás",
+      "downloadSize": "19 KB"
     }
   ],
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-17",
   "series": [
     {
       "id": "magyarorszag-tortenete",

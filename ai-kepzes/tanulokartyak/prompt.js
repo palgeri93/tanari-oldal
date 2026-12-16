@@ -1,0 +1,3 @@
+'use strict';
+const text=document.querySelector('#prompt-text'),copy=document.querySelector('#copy-prompt'),status=document.querySelector('#copy-status');
+fetch('../anyagok/tanulokartya-metaprompt.txt').then(r=>{if(!r.ok)throw Error('fetch');return r.text();}).then(prompt=>{text.textContent=prompt;copy.disabled=false;copy.onclick=async()=>{try{await navigator.clipboard.writeText(prompt);status.textContent='A metaprompt a vágólapra került.';}catch{status.textContent='Jelöld ki és másold ki a lent látható szöveget, vagy töltsd le a TXT-fájlt.';}};}).catch(()=>{text.textContent='A metaprompt most nem tölthető be. A fenti hivatkozással letöltheted a TXT-fájlt.';});
