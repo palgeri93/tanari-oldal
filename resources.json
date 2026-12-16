@@ -81,7 +81,7 @@
       "icon": "✧",
       "color": "#256458",
       "tint": "#e7f1eb",
-      "description": "Interaktív tanulói műhelyek, narrált Árpád-kori tananyag, nyomtatható tanulókártyák és letölthető tanári metapromptok."
+      "description": "Interaktív tanulói műhelyek, testnevelési mozgásbemutató, narrált Árpád-kori tananyag, nyomtatható tanulókártyák és tanári metapromptok."
     }
   ],
   "resources": [
@@ -3202,6 +3202,16 @@
       "embed": false,
       "source": "Saját hozzáadás",
       "downloadSize": "19 KB"
+    },
+    {
+      "id": "ai-mozgasmuhely",
+      "title": "Mozgásműhely - bemelegítés alsósoknak",
+      "category": "ai-kepzes",
+      "description": "Nyolc bemelegítő mozdulat animált pálcikaemberrel szemből és oldalról. 1–4. osztály, időzítő, tanári sorrendállítás és kivetítőnézet.",
+      "url": "https://palfigergo.hu/ai-kepzes/bemelegites/",
+      "embed": false,
+      "kind": "Testnevelés",
+      "source": "Saját alkalmazás"
     }
   ],
   "updatedAt": "2026-12-17",
