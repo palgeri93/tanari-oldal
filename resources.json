@@ -307,16 +307,18 @@
     },
     {
       "id": "link-07",
-      "title": "Tudáshódító",
+      "title": "Honfoglaló",
       "category": "tanulas",
-      "description": "Játékos tanulást segítő alkalmazás.",
-      "url": "https://palgeri93.alwaysdata.net/",
+      "description": "Hódíts tudással! Nagy Magyarország-térkép, várválasztás, területfoglalás és hat harci kör. Online szobák 2–4 játékosnak, saját kérdésbankkal; helyes válasz után a gyorsaság dönt.",
+      "url": "https://palfigergo.hu/honfoglalo/",
       "embed": false,
-      "source": "Symbaloo",
-      "sourceTitle": "Tudáshódító",
-      "group": "Könyvjelzők",
+      "source": "Saját alkalmazás",
+      "sourceTitle": "Honfoglaló",
+      "group": "Tudás és stratégia",
       "featured": true,
-      "kind": "Alkalmazás"
+      "kind": "Online területfoglaló játék",
+      "preview": "assets/honfoglalo-logo.svg",
+      "previewAlt": "Honfoglaló: aranyszínű háromtornyos vár mélyzöld alapon"
     },
     {
       "id": "link-08",
